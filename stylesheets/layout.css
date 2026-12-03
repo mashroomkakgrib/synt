@@ -1,0 +1,120 @@
+body {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  overflow: hidden;
+  background: color(srgb 0.7765362263 0.3128282428 0.6999604702)
+    url("../images/grid-for-background.svg") center / cover no-repeat;
+}
+
+.synthesizer {
+  /* Scale the complete 1512 × 800 Figma frame about its center. */
+  --scale: tan(atan2(min(100vw, 189dvh), 1512px));
+  position: absolute;
+  width: 1512px;
+  height: 800px;
+  overflow: hidden;
+  transform: scale(var(--scale));
+}
+
+.console {
+  position: absolute;
+  inset: 0;
+  /* Map the previous screen origin to its position in the 1512 × 800 frame. */
+  transform-origin: 0 0;
+  transform: translate(435.6211px, 166.788024px) rotate(-1.478285deg)
+    scale(1.082887074) translate(-349.800140px, -177.079681px);
+}
+
+.console-art,
+.screen,
+.console-button {
+  position: absolute;
+}
+
+.console-art,
+.screen {
+  pointer-events: none;
+}
+
+.console-button {
+  cursor: pointer;
+}
+
+.console-button:focus-visible {
+  filter: brightness(1.65);
+}
+
+.console-art {
+  left: -42px;
+  top: 1.979520096px;
+}
+
+.screen {
+  left: 349.800140381px;
+  top: 142.158828735px;
+}
+
+#arrow-button3 {
+  left: 129.624938965px;
+  top: 484.215057373px;
+  width: 61px;
+  height: 87px;
+  clip-path: path("M0.0176214 11.8409C-0.285849 7.03073 3.36751 2.88534 8.17764 2.58187L28.4998 1.29974L48.8219 0.0176219C53.6321 -0.285848 57.7775 3.36752 58.0809 8.17764L60.9808 54.1424C61.1184 56.3221 60.4335 58.4743 59.0615 60.1737L40.1374 83.6146C36.9232 87.5959 30.9889 87.9703 27.2998 84.4245L5.57962 63.5478C4.00494 62.0343 3.05505 59.9854 2.91753 57.8056L0.0176214 11.8409Z");
+}
+
+#arrow-button2 {
+  left: 64.637092590px;
+  top: 558.140136719px;
+  width: 87px;
+  height: 61px;
+  clip-path: path("M8.17764 2.91725C3.36752 3.22072 -0.285849 7.36611 0.0176209 12.1762L1.29974 32.4984L2.58187 52.8205C2.88534 57.6307 7.03072 61.284 11.8408 60.9806L57.8056 58.0806C59.9854 57.9431 62.0343 56.9932 63.5478 55.4186L84.4245 33.6984C87.9703 30.0093 87.5959 24.075 83.6146 20.8608L60.1737 1.93664C58.4743 0.564669 56.3221 -0.120177 54.1424 0.0173447L8.17764 2.91725Z");
+}
+
+#arrow-button4 {
+  left: 177.233261108px;
+  top: 549.719238281px;
+  width: 87px;
+  height: 61px;
+  clip-path: path("M75.0188 0.0176214C79.8289 -0.285849 83.9743 3.36751 84.2778 8.17764L85.5599 28.4998L86.842 48.8219C87.1455 53.6321 83.4921 57.7775 78.682 58.0809L32.7173 60.9808C30.5375 61.1184 28.3854 60.4335 26.686 59.0615L3.24511 40.1374C-0.736267 36.9232 -1.11065 30.9889 2.43519 27.2998L23.3118 5.57962C24.8253 4.00494 26.8743 3.05505 29.0541 2.91753L75.0188 0.0176214Z");
+}
+
+#arrow-button1 {
+  left: 138.045867920px;
+  top: 596.810241699px;
+  width: 61px;
+  height: 87px;
+  clip-path: path("M2.91724 78.682C3.22071 83.4922 7.3661 87.1455 12.1762 86.8421L32.4984 85.5599L52.8205 84.2778C57.6306 83.9743 61.284 79.829 60.9805 75.0188L58.0806 29.0541C57.9431 26.8743 56.9932 24.8254 55.4185 23.3118L33.6984 2.4352C30.0093 -1.11064 24.075 -0.736244 20.8608 3.24513L1.93662 26.686C0.564654 28.3854 -0.120193 30.5375 0.0173294 32.7173L2.91724 78.682Z");
+}
+
+#button1 {
+  left: 33.164356232px;
+  top: 243.828399658px;
+  width: 132px;
+  height: 50px;
+  clip-path: path("M 20.798260 5.541268 L 107.919047 0.044827 A 22.195 22.195 0 0 1 110.714050 44.346747 L 23.593263 49.843188 A 22.195 22.195 0 0 1 20.798260 5.541268 Z");
+}
+
+#button2 {
+  left: 29.374782562px;
+  top: 183.759307861px;
+  width: 132px;
+  height: 50px;
+  clip-path: path("M 20.798270 5.541268 L 107.919057 0.044827 A 22.195 22.195 0 0 1 110.714060 44.346747 L 23.593273 49.843188 A 22.195 22.195 0 0 1 20.798270 5.541268 Z");
+}
+
+#round-button1 {
+  left: 1030.087158203px;
+  top: 504.796844482px;
+  width: 144px;
+  height: 144px;
+  clip-path: circle(71.771px at 71.773499px 71.773483px);
+}
+
+#round-button2 {
+  left: 1119.414794922px;
+  top: 377.257293701px;
+  width: 144px;
+  height: 144px;
+  clip-path: circle(71.771px at 71.773499px 71.773483px);
+}

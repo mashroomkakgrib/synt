@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+body,
+button {
+  margin: 0;
+}
+
+button {
+  appearance: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+img {
+  display: block;
+}
